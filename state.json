@@ -1,7 +1,7 @@
 {
   "in_stock": true,
   "detail": "json: available: 33,3 x 96 mm",
-  "last_checked": "2026-12-30 02:57:29 UTC",
-  "fail_streak": 92,
+  "last_checked": "2026-12-30 10:31:40 UTC",
+  "fail_streak": 93,
   "last_error": "no stock indicator found on page"
 }
